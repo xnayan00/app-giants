@@ -3,6 +3,7 @@ import { WebView } from 'react-native-webview';
 import * as Device from 'expo-device';
 import * as Notifications from 'expo-notifications';
 import { Button, View, Platform } from 'react-native';
+import SplashScreen from './SplashScreen';
 
 Notifications.setNotificationHandler({
   handleNotification: async () => ({
@@ -14,10 +15,17 @@ Notifications.setNotificationHandler({
 
 export default function App() {
   const [expoPushToken, setExpoPushToken] = useState('');
+  const [showSplashScreen, setShowSplashScreen] = useState(true);
   const webviewRef = useRef(null);
 
   useEffect(() => {
     registerForPushNotificationsAsync().then(token => setExpoPushToken(token));
+
+    const timer = setTimeout(() => {
+      setShowSplashScreen(false);
+    }, 3000);
+
+    return () => clearTimeout(timer);
   }, []);
 
   const INJECTED_JAVASCRIPT = `
@@ -26,6 +34,10 @@ export default function App() {
     true;
   `;
 
+  if (showSplashScreen) {
+    return <SplashScreen />;
+  }
+
   return (
     <View style={{ flex: 1 }}>
       <WebView 
@@ -33,12 +45,12 @@ export default function App() {
         source={{ uri: 'https://apphom.plataformagiants.com.br/login' }} 
         injectedJavaScript={INJECTED_JAVASCRIPT}
       />
-      <Button
+      {/* <Button
         title="Press to schedule a notification"
         onPress={async () => {
           await schedulePushNotification();
         }}
-      />
+      /> */}
     </View>
   );
 }
@@ -46,8 +58,8 @@ export default function App() {
 async function schedulePushNotification() {
   await Notifications.scheduleNotificationAsync({
     content: {
-      title: "Bem vindo ao App Giants!",
-      body: 'Uma push notification foi enviada para você!',
+      title: "You've got mail! 📬",
+      body: 'Here is the notification body',
       data: { data: 'goes here' },
     },
     trigger: { seconds: 2 },
