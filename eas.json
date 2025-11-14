@@ -1,17 +1,15 @@
 {
   "cli": {
     "version": ">= 16.27.0",
-    "appVersionSource": "remote"
+    "appVersionSource": "remote",
+    "hooks": {
+      "pre-install": "bash ./.eas/eas-build-pre-install.sh"
+    }
   },
   "build": {
     "development": {
       "developmentClient": true,
       "distribution": "internal",
-      "android": {
-        "hooks": {
-          "preInstall": "bash ./.eas/eas-build-pre-install.sh"
-        }
-      },
       "env": {
         "GOOGLE_SERVICES_JSON_CONTENT": "@GOOGLE_SERVICES_JSON_CONTENT"
       }
