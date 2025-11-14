@@ -1,2 +1,3 @@
-#!/usr/bin/env bash
-command: bash ./.eas/eas-build-pre-install.sh
+hook:
+  name: "create google-services.json"
+  run: bash ./.eas/eas-build-pre-install.sh
