@@ -7,9 +7,9 @@
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:769099459378:android:abe78b7dd30f872056452b",
+        "mobilesdk_app_id": "1:769099459378:android:ecdbabe83d704c8c56452b",
         "android_client_info": {
-          "package_name": "grupoacelerador.appgiants"
+          "package_name": "com.yanmendesga.appgiants"
         }
       },
       "oauth_client": [],
