@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+command: bash ./.eas/eas-build-pre-install.sh
