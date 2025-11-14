@@ -3,7 +3,7 @@
     "version": ">= 16.27.0",
     "appVersionSource": "remote",
     "hooks": {
-      "pre-install": "bash ./.eas/eas-build-pre-install.sh"
+      "pre-build": "bash ./.eas/eas-build-pre-install.sh"
     }
   },
   "build": {
