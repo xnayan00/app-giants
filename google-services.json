@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "769099459378",
+    "project_id": "app-giants-151e1",
+    "storage_bucket": "app-giants-151e1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:769099459378:android:abe78b7dd30f872056452b",
+        "android_client_info": {
+          "package_name": "grupoacelerador.appgiants"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTnpmOpMLDgX3O7vZcrsAJg9jnkRDXbE0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
