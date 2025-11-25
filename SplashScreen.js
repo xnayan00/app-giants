@@ -5,7 +5,7 @@ const SplashScreen = () => {
   return (
     <View style={styles.container}>
       <Image source={require('./assets/icon.png')} style={styles.logo} />
-      <Text style={styles.title}>App Giants</Text>
+      <Text style={styles.title}>Giants</Text>
     </View>
   );
 };
